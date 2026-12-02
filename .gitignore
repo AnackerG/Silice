@@ -19,3 +19,4 @@ antlr/*Parser.*
 
 # Nix
 result
+*.tar.gz
